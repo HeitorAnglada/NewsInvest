@@ -1,0 +1,22 @@
+# segredos e chaves
+segredos.properties
+*.jks
+*.keystore
+local.properties
+# dados pessoais: carteira, resumos, áudios e APK montado (leva a chave de leitura dentro)
+audio/
+*.mp3
+*.wav
+brief.json
+ativos.json
+curta.txt
+completa.txt
+pronuncias.json
+*.bin
+*.apk
+# gerados
+build/
+.gradle/
+apk/baixados/
+apk/app/src/main/assets/
+__pycache__/

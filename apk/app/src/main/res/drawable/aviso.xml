@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo "sol no i": o N em traço de gráfico, com o sol nascendo no lugar do ponto do i. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <group android:scaleX="0.076" android:scaleY="0.076" android:translateX="-7.9" android:translateY="-8.4">
+        <path android:pathData="M142,372V176L318,348V262" android:strokeWidth="42" android:strokeColor="#FFFFFF" android:strokeLineCap="round" android:strokeLineJoin="round" />
+        <path android:pathData="M250,218a68,68 0,0 1,136 0z" android:fillColor="#FFFFFF" />
+    </group>
+</vector>
