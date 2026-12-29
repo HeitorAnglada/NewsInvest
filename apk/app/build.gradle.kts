@@ -15,8 +15,8 @@ android {
         applicationId = "app.newsinvest.pessoal"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
         for (k in listOf("url", "token", "chave")) buildConfigField("String", k.uppercase(), "\"${project.findProperty("teste.$k") ?: seg.getProperty(k)}\"")
         ndk { abiFilters += if (project.hasProperty("emulador")) listOf("x86_64") else listOf("arm64-v8a") }
     }
